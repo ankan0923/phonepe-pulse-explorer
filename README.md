@@ -100,3 +100,14 @@ phonepe_app/
 ## Tech stack
 
 Python, pandas, Streamlit, Plotly, Power BI.
+
+## Author
+
+**Ankan Chowdhury**
+
+Data Analytics \| SQL \| Power BI \| Python \| Streamlit
+
+------------------------------------------------------------------------
+
+*If you find this project useful, feel free to explore the code,
+dashboards, and analytical workflow.*
