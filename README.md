@@ -1,8 +1,9 @@
+![Alt text describing the image](assets/logo.png)
 # PhonePe Pulse Explorer
 
 Interactive dashboards built on anonymised, aggregated PhonePe Pulse data for 36 states and union territories, from 2018 Q1 to 2022 Q4. The project has a **Streamlit web app** and a **Power BI dashboard**.
 
-> Unofficial student project. Not affiliated with or endorsed by PhonePe.
+> This is Unofficial project. Not affiliated with or endorsed by PhonePe.
 
 ## Features
 
@@ -99,12 +100,3 @@ phonepe_app/
 ## Tech stack
 
 Python, pandas, Streamlit, Plotly, Power BI.
-
-## Credits
-
-- Data: [PhonePe Pulse](https://github.com/PhonePe/pulse)
-- Map shapes: [AbhinavSwami28/india-official-geojson](https://github.com/AbhinavSwami28/india-official-geojson) (MIT licence). Check the boundaries before publishing.
-
-## Logo
-
-This repository does not include the PhonePe logo. If you add one, use an official file and follow the brand owner's terms.
