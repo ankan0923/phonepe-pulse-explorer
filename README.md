@@ -80,7 +80,7 @@ Notes:
    ```
    streamlit run app.py
    ```
-4. Open http://localhost:8501
+4. **[PhonePay Pluse Explorer](https://i6jjyopcc5mjjbmjxo6cz5.streamlit.app/)**
 
 The map downloads India's state shapes on first run (internet needed) and saves them as `india_states.geojson`. You can also upload your own GeoJSON on the Live Map page.
 
