@@ -105,7 +105,7 @@ Python, pandas, Streamlit, Plotly, Power BI.
 
 **Ankan Chowdhury**
 
-Data Analytics \| SQL \| Power BI \| Python \| Streamlit
+Data Analytics \| Power BI \| Power Query \| Streamlit
 
 ------------------------------------------------------------------------
 
